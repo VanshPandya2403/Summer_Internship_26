@@ -1,0 +1,18 @@
+h1{
+	color:red;
+}
+body{
+	background-color:black;
+}
+header{
+	padding: 30px;
+	display:flex;
+}
+.logo{
+	color: white;
+	font-size: 28px;
+	font-family:Arial,Helvetica
+}
+.logo-span{
+	color: #b026ff
+}
